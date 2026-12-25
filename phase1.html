@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phase 1: Assembling the Avengers | Marvel Movie Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-phase="1">
+  <header>
+    <a class="logo" href="index.html">Marvel Movie Tracker</a>
+    <nav aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="movies.html">All movies</a>
+    <a href="phase1.html" aria-current="page">Phase 1</a>
+    <a href="phase2.html">Phase 2</a>
+    <a href="phase3.html">Phase 3</a>
+    <a href="phase4.html">Phase 4</a>
+    <a href="phase5.html">Phase 5</a>
+    <a href="phase6.html">Phase 6</a>
+    <a href="stats.html">My stats</a>
+    <a href="ranking.html">My ranking</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Phase 1: Assembling the Avengers</h1>
+    <div class="tools">
+      <label>Search <input id="search" type="search" placeholder="Movie title"></label>
+      <label>Show <select id="filter"><option value="all">All</option><option value="watched">Watched</option><option value="unwatched">Not watched</option></select></label>
+    </div>
+    <p id="progress" aria-live="polite"></p>
+    <ul id="list"></ul>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

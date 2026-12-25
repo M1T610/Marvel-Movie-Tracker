@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Track Marvel Movies | Marvel Movie Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Marvel Movie Tracker</a>
+    <nav aria-label="Main">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="movies.html">All movies</a>
+    <a href="phase1.html">Phase 1</a>
+    <a href="phase2.html">Phase 2</a>
+    <a href="phase3.html">Phase 3</a>
+    <a href="phase4.html">Phase 4</a>
+    <a href="phase5.html">Phase 5</a>
+    <a href="phase6.html">Phase 6</a>
+    <a href="stats.html">My stats</a>
+    <a href="ranking.html">My ranking</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Track every Marvel movie you watched</h1>
+    <p>Tick the movies watched, rate it, and see how far you have left to go.</p>
+    <p id="progress"></p>
+    <p id="next"></p>
+    <p><a class="button" href="movies.html">Browse all movies</a></p>
+    <h2>Can't decide what to watch?</h2>
+    <button id="random" type="button">Pick one for me</button>
+    <p id="result" aria-live="polite"></p>
+    <h2>My top 3</h2>
+    <ol id="top"></ol>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
